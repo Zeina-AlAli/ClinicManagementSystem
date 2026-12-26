@@ -26,6 +26,8 @@ namespace ClinicManagementSystem.Extensions
 
             var folderPath = Path.Combine(app.Environment.ContentRootPath, "DataSeeding", "Files");
             await ClinicDataSeeder.DataSeeder(dbContext, folderPath, logger);
+
+           
         }
     }
 }
