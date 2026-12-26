@@ -10,5 +10,10 @@
 
         public bool IsActive { get; set; }
 
+        #region Relation Navigation
+        
+        public ICollection<Doctor> ClinicDoctors { get; set; } = default!;
+        #endregion
+
     }
 }
